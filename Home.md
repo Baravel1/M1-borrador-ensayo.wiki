@@ -6,6 +6,7 @@
 
 Aplicación móvil Android que ofrece retos absurdos y creativos a los usuarios, con el objetivo de fomentar la diversión, la espontaneidad y la viralización en redes sociales. Cada día se presenta un nuevo desafío que los usuarios pueden grabar, editar y compartir en plataformas como TikTok, Instagram o YouTube Shorts.
 
+---
 
 ## 2. Exposición del problema
 
