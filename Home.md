@@ -1,4 +1,4 @@
-# 📱 M1 – Borrador del Proyecto de Aplicación Android
+# M1 – Borrador del Proyecto de Aplicación Android
 
 ## 1. Descripción del proyecto
 
